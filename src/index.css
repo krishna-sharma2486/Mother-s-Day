@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  position: relative;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+  background: #FAF3F0;
+  color: #3E3232;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+.perspective {
+  perspective: 1000px;
+}
